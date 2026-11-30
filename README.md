@@ -1,0 +1,1 @@
+# typing_rush1
